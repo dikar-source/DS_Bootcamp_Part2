@@ -1,0 +1,7 @@
+uller/
+*.zip
+*.json
+epi_r.csv
+__pycache__/
+.ipynb_checkpoints/
+*:Zone.Identifier
